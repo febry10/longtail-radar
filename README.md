@@ -85,7 +85,17 @@ leave-one-out validated value models; logistic-odds AUC 0.8305 / Brier
 
 ## Screenshots
 
-<!-- Placeholder: terminal brief + HTML report captures to be added with the demo video. -->
+Live terminal brief (real CoinGecko data, 51 long-tail Solana tokens screened):
+
+![Live terminal brief](docs/terminal-live.png)
+
+HTML report (score, confidence, rank range, risk flags):
+
+![HTML report](docs/html-report.png)
+
+Fixture mode — a +112%/24h pump flagged and ranked below a healthy token:
+
+![Fixture pump flag](docs/fixture-pump-flag.png)
 
 Sample-fixture output (invented demo data, no key):
 

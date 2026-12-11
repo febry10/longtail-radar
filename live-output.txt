@@ -1,0 +1,50 @@
+LongTail Radar — LIVE CoinGecko data
+Screened 51 long-tail Solana tokens · evidence-first score 0–100 · not financial advice
+
+#1 CASH (CASH) — score 62.5, confidence 0.83, rank range 1–1
+    mcap $138.4M · vol24h $4.8M · pool $2.7M · 24h -0.07286%
+#2 PENGU (Pudgy Penguins) — score 57.5, confidence 0.67, rank range 2–2
+    mcap $204.6M · vol24h $35.9M · pool — · 24h -2.91753%
+    ⚠ no pool data — liquidity estimated from market cap
+#3 EURCV (EUR CoinVertible) — score 58, confidence 0.5, rank range 3–3
+    mcap $184.8M · vol24h $36.8M · pool — · 24h -0.37947%
+    ⚠ no pool data — liquidity estimated from market cap
+#4 WIF (dogwifhat) — score 56.4, confidence 0.5, rank range 4–5
+    mcap $115.4M · vol24h $27.0M · pool — · 24h -2.83676%
+    ⚠ no pool data — liquidity estimated from market cap
+#5 REUSD (Re Protocol reUSD) — score 55.4, confidence 0.5, rank range 4–6
+    mcap $230.3M · vol24h $24.6M · pool — · 24h -0.00245%
+    ⚠ no pool data — liquidity estimated from market cap
+#6 GRASS (Grass) — score 54.6, confidence 0.5, rank range 5–7
+    mcap $240.4M · vol24h $25.3M · pool — · 24h 14.87763%
+    ⚠ no pool data — liquidity estimated from market cap
+#7 BAT (Basic Attention) — score 53.6, confidence 0.5, rank range 6–8
+    mcap $84.9M · vol24h $8.8M · pool — · 24h -0.21358%
+    ⚠ no pool data — liquidity estimated from market cap
+#8 BONK (Bonk) — score 53.3, confidence 0.5, rank range 7–8
+    mcap $164.4M · vol24h $13.7M · pool — · 24h -1.07873%
+    ⚠ no pool data — liquidity estimated from market cap
+#9 AUSD (AUSD) — score 50.2, confidence 0.5, rank range 9–12
+    mcap $145.7M · vol24h $5.5M · pool — · 24h -0.04595%
+    ⚠ no pool data — liquidity estimated from market cap
+#10 ZBCN (Zebec Network) — score 50.2, confidence 0.5, rank range 9–12
+    mcap $133.1M · vol24h $7.1M · pool — · 24h -1.81814%
+    ⚠ no pool data — liquidity estimated from market cap
+#11 TRUMP (Official Trump) — score 49, confidence 0.5, rank range 9–17
+    mcap $237.0M · vol24h $57.3M · pool — · 24h 0.09392%
+    ⚠ no pool data — liquidity estimated from market cap
+#12 JTO (Jito) — score 48.7, confidence 0.5, rank range 10–19
+    mcap $83.9M · vol24h $23.9M · pool — · 24h -6.32424%
+    ⚠ no pool data — liquidity estimated from market cap
+#13 FRXUSD (Frax USD) — score 48.5, confidence 0.5, rank range 11–14
+    mcap $85.2M · vol24h $2.3M · pool — · 24h -0.02002%
+    ⚠ no pool data — liquidity estimated from market cap
+#14 LBTC (Lombard BTC) — score 48, confidence 0.5, rank range 12–16
+    mcap $205.9M · vol24h $7.1M · pool — · 24h -3.52923%
+    ⚠ no pool data — liquidity estimated from market cap
+#15 XAUT0 (Tether Gold Tokens) — score 47.8, confidence 0.5, rank range 12–16
+    mcap $106.2M · vol24h $2.7M · pool — · 24h -2.05886%
+    ⚠ no pool data — liquidity estimated from market cap
+
+Data: CoinGecko (https://www.coingecko.com). Verify before acting — long-tail tokens are high risk.
+HTML report written to report.html
